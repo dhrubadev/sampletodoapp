@@ -1,0 +1,17 @@
+{
+  "frontendFolder": "/Users/dhrubabanerjee/CascadeProjects/todo-app/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "/Users/dhrubabanerjee/CascadeProjects/todo-app/frontend/generated/jar-resources",
+  "staticOutput": "/Users/dhrubabanerjee/CascadeProjects/todo-app/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "/Users/dhrubabanerjee/CascadeProjects/todo-app/target/classes/META-INF/VAADIN/config",
+  "frontendBundleOutput": "/Users/dhrubabanerjee/CascadeProjects/todo-app/target/classes/META-INF/VAADIN/webapp",
+  "devBundleOutput": "/Users/dhrubabanerjee/CascadeProjects/todo-app/src/main/dev-bundle/webapp",
+  "devBundleStatsOutput": "/Users/dhrubabanerjee/CascadeProjects/todo-app/src/main/dev-bundle/config",
+  "jarResourcesFolder": "/Users/dhrubabanerjee/CascadeProjects/todo-app/frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "/Users/dhrubabanerjee/CascadeProjects/todo-app/target/sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}

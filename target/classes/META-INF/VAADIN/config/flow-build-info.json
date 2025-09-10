@@ -1,0 +1,16 @@
+{
+  "productionMode": false,
+  "eagerServerLoad": false,
+  "npmFolder": "/Users/dhrubabanerjee/CascadeProjects/todo-app",
+  "node.version": "v20.9.0",
+  "node.download.root": "https://nodejs.org/dist/",
+  "frontendFolder": "/Users/dhrubabanerjee/CascadeProjects/todo-app/frontend",
+  "connect.javaSourceFolder": "/Users/dhrubabanerjee/CascadeProjects/todo-app/src/main/java",
+  "javaResourceFolder": "/Users/dhrubabanerjee/CascadeProjects/todo-app/src/main/resources",
+  "connect.applicationProperties": "/Users/dhrubabanerjee/CascadeProjects/todo-app/src/main/resources/application.properties",
+  "connect.openApiFile": "/Users/dhrubabanerjee/CascadeProjects/todo-app/target/generated-resources/openapi.json",
+  "project.frontend.generated": "/Users/dhrubabanerjee/CascadeProjects/todo-app/frontend/generated",
+  "pnpm.enable": false,
+  "require.home.node": false,
+  "build.folder": "target"
+}

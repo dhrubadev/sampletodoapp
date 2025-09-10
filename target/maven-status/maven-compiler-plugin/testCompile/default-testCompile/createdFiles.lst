@@ -1,0 +1,6 @@
+com/todoapp/integration/TaskCompletionIntegrationTest.class
+com/todoapp/integration/WorkPersonalSeparationIntegrationTest.class
+com/todoapp/integration/QuickTaskEntryIntegrationTest.class
+com/todoapp/integration/TaskDetailsIntegrationTest.class
+com/todoapp/integration/DueDatesRemindersIntegrationTest.class
+com/todoapp/service/TaskServiceTest.class

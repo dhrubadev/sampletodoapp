@@ -1,0 +1,7 @@
+com/todoapp/model/Task.class
+com/todoapp/TodoApplication.class
+com/todoapp/repository/TaskRepository.class
+com/todoapp/model/Task$TaskStatus.class
+com/todoapp/model/Task$TaskPriority.class
+com/todoapp/service/TaskService.class
+com/todoapp/view/MainView.class
